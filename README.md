@@ -1,4 +1,4 @@
-Black–Scholes Option Pricing Analysis using NIFTY Option Chain
+Black-Scholes Option Pricing Analysis using NIFTY Option Chain
 
 This project implements the Black–Scholes option pricing model in Python using real NIFTY option chain data. The goal is to examine how closely theoretical option pricing aligns with actual market prices and to visualize key option market dynamics.
 
